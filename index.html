@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SILA - Sistem informasi Layanan Akademik</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com"> 
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin> 
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel ="stylesheet" href ="css/style.css">
+</head>
+<body>
+    <header class = "navbar">
+        <div class = "navbar-inner container">
+            <a href="index.html">🎓 SILA</a>
+            <input type="checkbox" id="navToggle" class="nav-toggle"> 
+            <label for="navToggle" class="hamburger"> 
+                <span></span> 
+                <span></span> 
+                <span></span> 
+            </label> 
+            <nav>
+                <ul class ="nav-menu">
+            <!-- # untuk kembali ke tujuan awalnya agar tidak error -->
+                    <li><a href="beranda.html"class="active">Beranda 
+                        </a></li>
+                    <li><a href="layanan.html">Ajukan Layanan</a></li> 
+                    <li><a href="riwayat.html">Riwayat</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <hr>
+    <!-- akhir header -->
+     <main>
+        <!-- awal main -->
+        <section class ="hero">
+            <div class ="container">
+                <h2>Selamat datang di SILA</h2>
+                <p>Ajukan layanan Akademik Anda Denga Mudah dan Pantau Prosessnya Secara Real Time.
+                <br>Tanpa antri,tanpa ribet.
+                </p>
+                <div  class = "hero-buttom">
+                    <a href="layanan.html"  class="btn btn-primary">🚀 Ajukan Layanan</a> 
+                    <a href="riwayat.html"  class="btn btn-outline">📄 Lihat riwayat</a> 
+                </div>
+            </div>
+            <!-- awal section -->
+            
+        </section>
+        <hr>
+
+        <section class = "section">
+            <div class ="container">
+                <h2> Layanan Kami</h2>
+                <p class ="section-desc">Pilih layanan yang anda butuhkan dan ajukan dalam hitungan detik</p>
+            
+            <div class = "cards-grid">
+                <article class = "card">
+                    <h3 >📜Surat Keterangan Aktif Kuliah (SKA)</h3>
+                    <p>Bukti mahasiswa terdaftar aktif dalam program studi saat ini.</p>
+                    <span class="card-code">(SKA)</span>
+                </article>
+                <article class="card">
+                    <h3>📅Cuti Akademik (CAK)</h3>
+                    <p>Permohonan izin cuti sementara dari program akademik yang sedang di tempuh.</p>
+                    <span class="card-code">(CAK)</span>
+                </article>
+
+                <article class ="card">
+                    <h3>✏️Perubahan Data Akademik (PDA)</h3>
+                    <p>perubahan data akademik seperti nama, program studi dan lain sebagainya</p>
+                    <span class="card-code">(PDA)</span>
+                </article>
+
+            <article class ="card">
+                <h3>✏️transkip nilai(TNM)</h3>
+                <p>perubahan data akademik seperti nama, program studi dan lain sebagainya</p>
+                <span class="card-code">(TNM)</span>
+            </article>
+            </div>
+            </div>
+
+        </section>
+        <hr>
+
+        <section class ="section">
+            <div class="container">
+                <h2>Cara Mengajukan</h2>
+                <p class ="section-desc">Proses pengajuan layanan akademik semudah 3 langkah :</p>
+
+                <div class ="step-grids">
+                    <div class="step">
+                        <div class = "step-number">1</div>
+                        <h3>isi form</h3>
+                        <p>lengkapi data pengajuan anda pada halaman ajukan layanan</p>
+                    </div>
+                    <div class="step">
+                        <div class = "step-number">2</div>
+                        <h3>Submit Data</h3>
+                        <p>klik tombol submit untuk mengirim pengajuan anda</p>
+                    </div>
+                    <div class="step">
+                        <div class = "step-number">3</div>
+                        <h3>Cek Riwayat</h3>
+                        <p>Pantau status pengajuan anda di halaman riwayat</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <hr>
+
+        <section class="section">
+            <div class="statistik">
+                <div class ="statistik-number">pengajuan:<b>0</b></div>
+                <div class ="statistik-number">Jenis layanan:<b>4</b></div>
+                <div class ="statistik-number">Akses:<b>24/7</b></div>
+            </div>
+        </section>
+        <hr>
+
+     </main>
+
+     <footer class="footer">
+         <div class="container footer-inner"> 
+
+            <div> 
+                <strong>🎓 SILA</strong> 
+                <p>Platform digital untuk pengajuan layanan akademik mahasiswa.</p> 
+            </div> 
+
+            <div class="footer-nav">
+
+                <h4>Navigasi</h4> 
+
+                <ul> 
+                    <li><a href="index.html">Beranda</a></li> 
+                    <li><a href="layanan.html">Ajukan Layanan</a></li> 
+                    <li><a href="riwayat.html">Riwayat</a></li> 
+                </ul> 
+
+            </div> 
+
+        </div>
+        
+     </footer>
+
+</body>
+</html>

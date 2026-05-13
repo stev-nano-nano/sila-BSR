@@ -1,0 +1,417 @@
+
+* { 
+margin: 0; 
+padding: 0; 
+box-sizing: border-box;
+}
+
+body { 
+background-color: #0f172a; 
+color: #e2e8f0; 
+} 
+
+h1, h2,h3 { 
+color: #f1f5f9; 
+}
+
+a { 
+color: #60a5fa; 
+text-decoration: none; 
+} 
+a:hover { 
+color: #93c5fd; 
+} 
+
+hr { 
+border: none; 
+border-top: 1px solid #334155; 
+}
+
+
+/* minggu 4 */
+/* ketika menu aktif maka link akan menjadi warna cerah dan lebih tebal */
+.active{
+    color: #f1f5f9;
+    font-weight:700
+}
+.hero {
+    padding: 48px 24px
+    ;text-align: center;
+}
+
+.hero h2{
+    font-size: 1.75rem;
+    margin-bottom: 12px;
+}
+
+.hero p{
+    margin-bottom: 16px;
+    color: #5008f8;
+}
+
+.section{
+    padding: 32px 24px;
+}
+
+.section-desc{
+    color:#334155;
+    margin-top: 13px;
+    margin-bottom:16px ;
+}
+
+.card{
+    border:1px solid #e2e8f0;
+    background-color: #232d3a;
+    padding:16px;
+    border-radius : 10px;
+    margin-bottom:12px;
+    /* tambah transisi */
+    transition: border-color 0.3s, transform 0.4s;
+}
+
+.card:hover{
+    border-color: 1px solid #69696900;
+    transform: translateY(-4px);
+}
+
+.card p{
+    color:#5008f8;
+    font-size : 0.9rem;
+}
+
+ul,ol{
+    padding-left: 24px;
+}
+
+li{
+    margin-bottom: 10px;
+    color:#334155
+}
+
+li strong{
+    color :#ffffff
+}
+
+footer{
+    padding: 24px;
+    text-align: center;
+    font-size: 12px;
+}
+
+
+/* M5 Page layout */
+
+/* batasi lebar konten maks 1000px dan atur posisinya selalu di tengah halaman */
+.container{
+    max-width: 1000px;
+    margin: 0 auto;
+    /* tengah horizontal */
+    padding:0 24px;
+}
+
+.navbar{
+    background-color: #232d3a;
+    border-bottom:1px solid #334155;
+    padding:16px;
+}
+.navbar-inner{
+    display: flex;
+    /* mode flex */
+    justify-content: space-between;
+    /* logo vs menu berjauhan */
+    align-items: center;
+}
+
+.logo{
+    font-size: 1.25 rem;
+    font-weight: 700;
+    color: #f1f5f9;
+}
+
+nav a :hover,
+nav b .active{
+    color: #f1f5f9;
+}
+
+.hero-buttom{
+    display: flex;
+    justify-content: center;
+    gap :12px;
+}
+
+.hero h1{
+    font-size: 2.25rem;
+    margin-bottom: 16px;
+}
+
+.btn{
+    display: inline-block;
+    padding : 12px 24px;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.btn-primary{
+    background-color: #7003ff;
+    color: #ffffff;
+}
+
+.btn-outline{
+    border: 1px solid #334155;
+    color: #e2e8f0;
+}
+
+.cards-grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin-top: 16px;
+}
+.card-code{
+    font-size: 0.75 rem;
+    font-weight: 600;
+    color: #60a5fa;
+    background-color: rgba(37,99,235,0.1);
+    padding : 4px 8px;
+    border-radius: 4px;
+}
+
+.card p{
+    margin-bottom: 8px;
+    font-size: 0.9 rem;
+}
+
+.step-grids{
+    display: flex;
+    gap : 16px;
+    margin-top: 16px;
+}
+.step{
+    flex :1;
+    /* lebar sama rata */
+    text-align: center;
+    background-color: #1e293b;
+    border-radius: 12px;
+    padding :24px 16px;
+}
+
+.step-number{
+    width: 40px;
+    height: 40px;
+    background-color: #2563eb;
+    color :#ffffff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    margin: 0 auto 12px;    
+    /* tengah horizontal + jarak bawah */
+}
+
+.step p{
+    color :#94a3b8;
+    font-size: 0.85rem;
+}
+
+.statistik-number{
+    font-size: 2rem ;
+    font-weight: 700;
+    color :#60a5fa
+}
+
+.statistik-label{
+   color:#232d3a;
+    font-size: 0,85 rem;
+    margin-top: 4px;
+}
+
+.navbar { 
+    background-color: #1e293b; 
+    border-bottom: 1px solid #334155; 
+    padding: 16px 0;
+    /* / Menempel di layar /  */
+    position: fixed;  
+    top: 0; 
+    left: 0; 
+    width: 100%; 
+     /* * / Pastikan selalu berada di paling atas lapisan lain  */ 
+    z-index: 1000;  
+}
+
+body { 
+    padding-top: 60px; 
+}    
+.nav-menu { 
+    list-style: none; 
+    display: flex; 
+    gap: 8px; 
+} 
+ 
+.nav-menu li a { 
+    color: #94a3b8; 
+    font-size: 0.9rem; 
+    padding: 8px 12px; 
+    border-radius: 6px; 
+} 
+ 
+.nav-menu li a:hover { 
+    color: #f1f5f9; 
+    background-color: rgba(255, 255, 255, 0.05); 
+    /* / Latar sedikit terang /  */
+} 
+ 
+.nav-menu li a.active { 
+    color: #f1f5f9; 
+    font-weight: 600;
+     background-color: rgba(37, 99, 235, 0.15); 
+     /* / Latar lebih terang untuk penanda aktif /  */
+} 
+ 
+/* / Footer navigation list /  */
+.footer-nav ul { 
+    list-style: none;
+    /* / Hilangkan bulatan list di footer juga /  */
+} 
+ 
+.footer-nav ul li { 
+    margin-bottom: 4px; 
+} 
+ 
+.footer-nav ul li a { 
+    color: #64748b; 
+    font-size: 0.85rem; 
+} 
+ 
+.footer-nav ul li a:hover { 
+    color: #93c5fd; 
+} 
+
+.nav-toggle { 
+    display: none; 
+} 
+ 
+.hamburger { 
+    display: none; 
+    flex-direction: column; 
+    gap: 5px; 
+    cursor: pointer; 
+    padding: 4px; 
+} 
+ 
+.hamburger span { 
+    display: block; 
+    width: 24px; 
+    height: 3px; 
+    background-color: #f1f5f9; 
+    border-radius: 2px; 
+}
+
+@media (max-width: 768px){ 
+    .navbar-inner { 
+        flex-wrap: wrap; 
+        /* / Izinkan elemen turun baris /  */
+    } 
+ 
+    .hamburger { 
+        display: flex; 
+        /* / Memunculkan toggle menu di layar HP /  */
+    } 
+ 
+    nav { 
+        width: 100%; 
+        order: 3; 
+    } 
+ 
+    .nav-menu { 
+        display: none; 
+        flex-direction: column; 
+        /* / Menu jadi vertikal /  */
+        gap: 0;
+        width: 100%; 
+        padding: 8px 0; 
+        border-top: 1px solid #334155; 
+        margin-top: 12px; 
+        } 
+    .nav-menu li a { 
+        display: block; 
+        padding: 10px 0; 
+        border-radius: 0; 
+        } 
+        /* / Ini adalah "Checkbox Hack" /  */
+    .nav-toggle:checked~nav .nav-menu { 
+        display: flex; 
+        } 
+    }
+    
+
+@media (max-width: 768px){
+
+    /* m07 */
+    /* judul web lebih kecil dilayar/mobile/tablet */
+    .hero h1{
+        font-size: 1.5 rem;
+    }
+
+    /* tombl berubah jadi vertikal (1 kolom) */
+    .hero-buttom{flex-direction: column;
+    }
+
+    /* card: dari dua kolom jadi 1 kolom */
+    .cards-grid{
+        grid-template-columns: 1fr;
+    }
+
+    .step-grids{
+        flex-direction: column;
+    }
+
+    .stats-grid{
+        flex-direction: column;
+    }
+
+    .footer-inner{
+        flex-direction: column;
+    }
+}
+
+
+/* layar mobile <= 480px */
+/* judul lebih kecil lagi */
+/* tombol lebar penuh */
+@media (max-width: 480px){
+    .hero h1{font-size: 1rem;
+    }
+
+    .hero p{
+        font-size: 0.8 rem;
+    }
+
+    .btn{
+        width: 100%;
+        text-align: center;
+    }
+}
+
+/* animasi */
+/* from: posisi awal(tersembunyi lalu geser kebawah) */
+/* to: posisi akhir (terlihat lalu posisi awal*/
+@keyframes fadeIn{
+    from{
+        opacity: 0;
+        /* transparan */
+        transform:translateY(20px) ;
+        /* geser sebanyak 20px */
+    }
+
+    to{
+        opacity: 1;
+        /* terlihat penuh */
+        transform: translateY(0);
+    }
+}
+/* panggil/gunakan animasi */
+body{
+    animation:fadeIn 0.4s ease-In;
+}
